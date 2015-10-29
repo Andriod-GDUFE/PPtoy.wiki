@@ -1,6 +1,6 @@
 # Wiki 
 
-## # 1、App name：PPtoy
+## 1、App name：PPtoy
 
 
 ## 2、Team :
