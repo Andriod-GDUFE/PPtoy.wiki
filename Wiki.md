@@ -9,8 +9,10 @@ Wiki
 
 3、Short description of the app
 Our group's app mainly for 2 to 4 year old infants. Our app can exercise the child's ability to recognize, let the child know what the purpose of a good thing, so that children can play in the world at the same time to deepen the understanding of the world.
+
 4、Idea Proposal
 https://github.com/Andriod-GDUFE/PPtoy/wiki/PPtoy-ideaproposal
+
 5、Product Backlog
 Product Backlog（1）
 https://github.com/liqingweng/PPtoy/wiki/Product-backlog%EF%BC%881%EF%BC%89
@@ -25,12 +27,14 @@ Content
 •Link to the content (questionnaire, pictures, links etc…)
 •This may be in GitHub issues and labelled as Content
 •We need to have access to all the content in one click!
+
 7、Scrums
 •Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted
 •Sprint 1
 •Spring 2
 •Sprint 3
 •…
+
 8、Demo & Retrospectives
 •Organized in inverse chronological order 
 •Demo & Retrospectives 3
