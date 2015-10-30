@@ -14,7 +14,9 @@
 ##  指导老师：尹华
 
 ## Short description of the app
-### Our group's app mainly for 2 to 4 year old infants. Our app can exercise the child's ability to recognize, let the child know what the purpose of a good thing, so that children can play in the game at the same time to deepen the understanding of the world.
+ Our group's app mainly for 2 to 4 year old infants. Our app can exercise the child's ability to recognize, let the child know what the purpose of a good thing, so that children can play in the game at the same time to deepen the understanding of the world.
+
+
 # 第一阶段：
 ###  1.ideaproposal
 [在线预览](https://github.com/ZhouTing07/PPtoy/wiki/PPtoy-ideaproposal)
