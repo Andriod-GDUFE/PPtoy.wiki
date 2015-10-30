@@ -44,7 +44,7 @@
 
 ###Process description
 
-[Process Description](https://github.com/Andriod-GDUFE/PPtoy/wiki/SoftwareProcessReflection(最终版)
+[Process Description](https://github.com/Andriod-GDUFE/PPtoy/wiki/SoftwareProcessReflection(最终版）)
 
 
 在这个过程中，本来我们是打算做很多个类的，结果发现出现了很大的问题，因为发现拖动这个代码过程是不能实现的，于是我们本来都是打算改为实行点击配对的，结果，后来经过不断的尝试，终于是成功解决了这个问题，但是我们发现时间不够用了，所以就归结为三个类，虽然其中其中还有很多的小问题。而在声音的应用上，本来是在网上进行寻找，都没能找到适合游戏的语音提醒，所以最后我们也都是进行自己配音，虽然不是很完美，但总体上海狮有达到要求，总得来说，问题蛮多的，不过经过一步一步的解决，总体上效果还是可以的。
