@@ -28,6 +28,9 @@
 
 ### Architecture &Design
 
+[Design](https://github.com/Andriod-GDUFE/PPtoy/wiki/%E6%9E%B6%E6%9E%84%E6%96%87%E6%A1%A3)
+
+
 ### Scrums
 * [sprint1](https://github.com/Andriod-GDUFE/PPtoy/wiki/PPtoy-planning%EF%BC%881%EF%BC%89)
 
