@@ -17,22 +17,18 @@
  Our group's app mainly for 2 to 4 year old infants. Our app can exercise the child's ability to recognize, let the child know what the purpose of a good thing, so that children can play in the game at the same time to deepen the understanding of the world.
 
 ### Idea Proposal
-[在线预览][Ideal Proposal](https://github.com/Andriod-GDUFE/PPtoy/wiki/PPtoy-ideaproposal)
-
-[下载地址]
+[Ideal Proposal](https://github.com/Andriod-GDUFE/PPtoy/wiki/PPtoy-ideaproposal)
 
 ### Product Backlog
-[在线预览]
 
-
-[在线预览]
-
-
-[在线预览]
+[Product backlog最终版](https://github.com/Andriod-GDUFE/PPtoy/wiki/Product-backlog-%E6%9C%80%E7%BB%88%E7%89%88)
 
 ### Architecture &Design
 
 ### Scrums
+[sprint1](https://github.com/Andriod-GDUFE/PPtoy/wiki/PPtoy-planning%EF%BC%881%EF%BC%89)
+[sprint2](https://github.com/Andriod-GDUFE/PPtoy/wiki/PPtoy-planning%EF%BC%882%EF%BC%89)
+[sprint3](https://github.com/Andriod-GDUFE/PPtoy/wiki/PPtoy-planning%EF%BC%883%EF%BC%89)
 
 
 ###Demo & Retrospectives
@@ -40,10 +36,11 @@
 
 ### Testing
 
-### Tools
 
 
 ###Process description
+
+[Process Reflection](https://github.com/Andriod-GDUFE/PPtoy/wiki/SoftwareProcessReflection(%E6%9C%80%E7%BB%88%E7%89%88%EF%BC%89)
 
 在这个过程中，本来我们是打算做很多个类的，结果发现出现了很大的问题，因为发现拖动这个代码过程是不能实现的，于是我们本来都是打算改为实行点击配对的，结果，后来经过不断的尝试，终于是成功解决了这个问题，但是我们发现时间不够用了，所以就归结为三个类，虽然其中其中还有很多的小问题。而在声音的应用上，本来是在网上进行寻找，都没能找到适合游戏的语音提醒，所以最后我们也都是进行自己配音，虽然不是很完美，但总体上海狮有达到要求，总得来说，问题蛮多的，不过经过一步一步的解决，总体上效果还是可以的。
 
@@ -77,16 +74,3 @@ NB:
 •The size of the images on the wiki must be adapted
 
 
-# 第一阶段：
-###  1.ideaproposal
-[在线预览](https://github.com/ZhouTing07/PPtoy/wiki/PPtoy-ideaproposal)
-[下载地址](https://github.com/ZhouTing07/PPtoy/blob/master/ideaproposal.doc)
-### 2.scrummeeting
-[在线预览](https://github.com/ZhouTing07/PPtoy/wiki/PPtoy-Scrum-meeting)
-[下载地址](https://github.com/ZhouTing07/PPtoy/blob/master/Scrummeeting.docx)
-### 3.planning
-[在线预览](https://github.com/ZhouTing07/PPtoy/wiki/PPtoy-planning)
-[下载地址](https://github.com/ZhouTing07/PPtoy/blob/master/planning.docx)
-### 4.product backlog
-[在线预览](https://github.com/ZhouTing07/PPtoy/wiki/PPtoy-productbacklog)
-[下载地址](https://github.com/ZhouTing07/PPtoy/blob/master/product%20backlog.doc)
