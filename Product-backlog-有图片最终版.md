@@ -20,7 +20,7 @@ ID	Name	Important 	How to demo	Notes
 	
 欢快的儿童纯音乐作为背景音乐，童趣背景静态图片；设置按钮可进入另一界面，可以进行背景音乐、游戏音乐的关闭或开启
 
-
+![启动软件](https://github.com/Andriod-GDUFE/PPtoy/blob/master/%E5%9B%BE%E7%89%87/%E6%96%87%E4%BB%B6IMG_20151029_170203.JPG)
 
 ## 2	登陆界面   20
 	
@@ -30,10 +30,9 @@ ID	Name	Important 	How to demo	Notes
 
 3、作为父母，如果我输入的用户名和密码是正确的，则顺利进入角色选择界面，如果是错误的，则提示我“输入错误，请重新输入”
 
-![图片](https://github.com/Andriod-GDUFE/PPtoy/blob/master/%E5%9B%BE%E7%89%87/%E6%96%87%E4%BB%B6IMG_20151029_163356.JPG)
+![登陆界面图片](https://github.com/Andriod-GDUFE/PPtoy/blob/master/%E5%9B%BE%E7%89%87/%E6%96%87%E4%BB%B6IMG_20151029_163356.JPG)
 
-https://github.com/Andriod-GDUFE/PPtoy/blob/master/%E5%9B%BE%E7%89%87/%E6%96%87%E4%BB%B6IMG_20151029_163356.JPG
-	
+
 ## 3	角色选择界面	10	
 
 1、作为父母，我选择母亲的那个图片，就可以帮助孩子选择游戏的种类
@@ -43,6 +42,8 @@ https://github.com/Andriod-GDUFE/PPtoy/blob/master/%E5%9B%BE%E7%89%87/%E6%96%87%
 3、作为父母，我想要有欢快的背景音乐和比较温馨的背景图片
 
 4、作为孩子，我想要卡通类欢快的背景图片和比较熟悉的儿歌背景音乐
+
+![角色选择界面](https://github.com/Andriod-GDUFE/PPtoy/blob/master/%E5%9B%BE%E7%89%87/%E6%96%87%E4%BB%B6IMG_20151029_163418.JPG)
 	
 ## 4	种类选择界面	20
 	
@@ -56,6 +57,8 @@ https://github.com/Andriod-GDUFE/PPtoy/blob/master/%E5%9B%BE%E7%89%87/%E6%96%87%
 
 5、作为父母，我想要帮孩子选择他游戏的关卡，我可以选择他薄弱的方面进行，这样可以有助于孩子的全面发展。	
 
+![种类选择界面](https://github.com/Andriod-GDUFE/PPtoy/blob/master/%E5%9B%BE%E7%89%87/%E6%96%87%E4%BB%B6IMG_20151029_163457.JPG)
+
 ## 5	关卡选择界面	10	
 
 1、作为一个孩子，我可以选择我喜欢的关卡直接进入游戏界面，在游戏中更好的开发自己的智力。
@@ -63,6 +66,8 @@ https://github.com/Andriod-GDUFE/PPtoy/blob/master/%E5%9B%BE%E7%89%87/%E6%96%87%
 2、作为一个孩子，我想要卡通类的图片，最好有欢快的背景音乐，而且触感可以灵敏一些，不要我点很多次或者点不准就没反应。
  	
 Notes：各类静态图片，点击时发出的声音
+
+
 
 ## 6	植物类游戏模块	50	
 
