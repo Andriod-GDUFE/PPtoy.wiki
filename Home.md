@@ -1,5 +1,5 @@
-## 项目名称：PPtoy
-## 项目人员：
+###  项目名称：PPtoy
+###  项目人员：
 周婷：1355597916@qq.com，Scrum master、teamer
 
 
@@ -10,11 +10,22 @@
 
 
 王琨：736766193@qq.com，teamer
-## 项目周期：八周
-##  指导老师：尹华
+###  项目周期：八周
+###  指导老师：尹华
 
-## Short description of the app
+###  Short description of the app
  Our group's app mainly for 2 to 4 year old infants. Our app can exercise the child's ability to recognize, let the child know what the purpose of a good thing, so that children can play in the game at the same time to deepen the understanding of the world.
+
+### Idea Proposal
+[在线预览]
+[下载地址]
+
+### Product Backlog
+[在线预览]
+[在线预览]
+[在线预览]
+
+
 
 
 # 第一阶段：
@@ -30,4 +41,3 @@
 ### 4.product backlog
 [在线预览](https://github.com/ZhouTing07/PPtoy/wiki/PPtoy-productbacklog)
 [下载地址](https://github.com/ZhouTing07/PPtoy/blob/master/product%20backlog.doc)
-
