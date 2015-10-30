@@ -17,7 +17,7 @@
  Our group's app mainly for 2 to 4 year old infants. Our app can exercise the child's ability to recognize, let the child know what the purpose of a good thing, so that children can play in the game at the same time to deepen the understanding of the world.
 
 ### Idea Proposal
-[在线预览]
+[在线预览][Ideal Proposal](https://github.com/Andriod-GDUFE/PPtoy/wiki/PPtoy-ideaproposal)
 
 [下载地址]
 
