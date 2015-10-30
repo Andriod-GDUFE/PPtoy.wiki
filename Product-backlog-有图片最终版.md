@@ -30,6 +30,8 @@ ID	Name	Important 	How to demo	Notes
 
 3、作为父母，如果我输入的用户名和密码是正确的，则顺利进入角色选择界面，如果是错误的，则提示我“输入错误，请重新输入”
 
+![图片](https://github.com/Andriod-GDUFE/PPtoy/blob/master/%E5%9B%BE%E7%89%87/%E6%96%87%E4%BB%B6IMG_20151029_163356.JPG)
+
 https://github.com/Andriod-GDUFE/PPtoy/blob/master/%E5%9B%BE%E7%89%87/%E6%96%87%E4%BB%B6IMG_20151029_163356.JPG
 	
 ## 3	角色选择界面	10	
