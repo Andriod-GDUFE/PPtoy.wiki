@@ -1,15 +1,15 @@
 ###  项目名称：PPtoy
 ###  项目人员：
-周婷：1355597916@qq.com，Scrum master、teamer
+* 周婷：1355597916@qq.com，Scrum master、teamer
 
 
-翁丽清：769403893@qq.com，Product owner teamer
+* 翁丽清：769403893@qq.com，Product owner teamer
 
 
-林碧华：962141934@qq.com，teamer
+* 林碧华：962141934@qq.com，teamer
 
 
-王琨：736766193@qq.com，teamer
+* 王琨：736766193@qq.com，teamer
 ###  项目周期：八周
 ###  指导老师：尹华
 
@@ -26,13 +26,13 @@
 ### Architecture &Design
 
 ### Scrums
-[sprint1](https://github.com/Andriod-GDUFE/PPtoy/wiki/PPtoy-planning%EF%BC%881%EF%BC%89)
+* [sprint1](https://github.com/Andriod-GDUFE/PPtoy/wiki/PPtoy-planning%EF%BC%881%EF%BC%89)
 
 
-[sprint2](https://github.com/Andriod-GDUFE/PPtoy/wiki/PPtoy-planning%EF%BC%882%EF%BC%89)
+* [sprint2](https://github.com/Andriod-GDUFE/PPtoy/wiki/PPtoy-planning%EF%BC%882%EF%BC%89)
 
 
-[sprint3](https://github.com/Andriod-GDUFE/PPtoy/wiki/PPtoy-planning%EF%BC%883%EF%BC%89)
+* [sprint3](https://github.com/Andriod-GDUFE/PPtoy/wiki/PPtoy-planning%EF%BC%883%EF%BC%89)
 
 
 ###Demo & Retrospectives
@@ -55,7 +55,7 @@
 * 交流主要是平时面对面的讨论，有时会使用微信或qq。
 
 
- 在整个过程中，当我们遇到问题以及有新想法的时候，我们是通过面对面交流或是网络及时进行交流（因为不在一个宿舍）。比如，在父母界面进去的时候，我们原先是想说直接从按钮进入孩子游戏的关卡界面，后来觉得可能通过按钮进入相关按钮然后又相应的资料介绍以及语音播报等多方面，就通过交流每个人的想法，有了更好的想法应用。通过思想不断的交流碰撞，有了更多更棒的主意，所以团队合作中的交流是非常之重要的。
+* 在整个过程中，当我们遇到问题以及有新想法的时候，我们是通过面对面交流或是网络及时进行交流（因为不在一个宿舍）。比如，在父母界面进去的时候，我们原先是想说直接从按钮进入孩子游戏的关卡界面，后来觉得可能通过按钮进入相关按钮然后又相应的资料介绍以及语音播报等多方面，就通过交流每个人的想法，有了更好的想法应用。通过思想不断的交流碰撞，有了更多更棒的主意，所以团队合作中的交流是非常之重要的。
 
 
 ###Calendar 
