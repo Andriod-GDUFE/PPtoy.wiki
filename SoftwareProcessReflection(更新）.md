@@ -1,6 +1,6 @@
 # Reflection on the software engineering process
   [One per team]
- In this document you will describe what process and tools you used to develop the software, focusing on each activity first, and, then, on the whole process. You will describe what worked well, what did not work, and what could be improved. You will also focus on reflecting on your team and communication during the project. This document must be posted on your wiki.
+###  In this document you will describe what process and tools you used to develop the software, focusing on each activity first, and, then, on the whole process. You will describe what worked well, what did not work, and what could be improved. You will also focus on reflecting on your team and communication during the project. This document must be posted on your wiki.
  Quality 
 How does the process you follow permit to improve the quality of the product you will deliver？
 其实主要的方式还是通过不断的学习不断的试验，以及想师兄师姐请教和向一些学的很好的同学问询。
