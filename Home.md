@@ -85,3 +85,6 @@ NB:
 •The organization of the wiki can be changed but all the components must be available
 •The size of the images on the wiki must be adapted
 
+
+###ppt
+[prize of PPtoy](https://prezi.com/oettqflfdn-f/the-ppt-of-pptoy/)
