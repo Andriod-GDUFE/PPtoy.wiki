@@ -50,7 +50,7 @@
 
 ###Process description
 
-[Process Description](https://github.com/Andriod-GDUFE/PPtoy/wiki/SoftwareProcessReflection(%E6%9C%80%E7%BB%88%E7%89%88%EF%BC%89)
+[Process description](https://github.com/Andriod-GDUFE/PPtoy/wiki/SoftwareProcessReflection(最终版）)
 
 
 
