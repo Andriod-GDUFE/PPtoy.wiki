@@ -41,9 +41,6 @@
 * [sprint3](https://github.com/Andriod-GDUFE/PPtoy/wiki/PPtoy-planning%EF%BC%883%EF%BC%89)
 
 
-###Demo & Retrospectives
-
-
 ### Testing
 
 [Testing](https://github.com/Andriod-GDUFE/PPtoy/wiki/Testing)
