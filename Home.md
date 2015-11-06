@@ -87,4 +87,4 @@ NB:
 
 
 ###ppt
-[prize of PPtoy](https://prezi.com/oettqflfdn-f/the-ppt-of-pptoy/)
+[Prezi of PPT](https://prezi.com/oettqflfdn-f/the-ppt-of-pptoy/)
